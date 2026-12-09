@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Dune: Parte dos", "year": 2024, "genre": "Ciencia ficción", "watched": false },
+  { "id": 2, "title": "El viaje de Chihiro", "year": 2001, "genre": "Animación", "watched": false },
+  { "id": 3, "title": "Interestelar", "year": 2014, "genre": "Ciencia ficción", "watched": false },
+  { "id": 4, "title": "Parásitos", "year": 2019, "genre": "Drama / Thriller", "watched": false },
+  { "id": 5, "title": "Spider-Man: Cruzando el multiverso", "year": 2023, "genre": "Animación", "watched": false },
+  { "id": 6, "title": "La La Land", "year": 2016, "genre": "Musical / Romance", "watched": false }
+]
