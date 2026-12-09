@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Catálogo funcional de películas para practicar TypeScript." />
+    <title>Cineclub — Catálogo de películas</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">TU CINE, A TU MANERA</p>
+        <h1>Catálogo de películas</h1>
+        <p>Explora, guarda tus favoritas y lleva el control de lo que ya viste.</p>
+      </header>
+
+      <section class="toolbar" aria-label="Buscar películas">
+        <label for="search">Buscar por título o género</label>
+        <input id="search" type="search" placeholder="Ej. ciencia ficción…" autocomplete="off" />
+      </section>
+
+      <div class="content-grid">
+        <section class="panel catalog-panel" aria-labelledby="catalog-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">DESCUBRE</p><h2 id="catalog-title">Películas</h2></div>
+            <span id="movie-count" class="count-badge">0 películas</span>
+          </div>
+          <div id="movie-list" class="movie-list" aria-live="polite"></div>
+        </section>
+
+        <aside class="panel favorites-panel" aria-labelledby="favorites-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">TU LISTA PERSONAL</p><h2 id="favorites-title">Favoritos</h2></div>
+            <span id="favorite-count" class="count-badge">0</span>
+          </div>
+          <p class="panel-hint">Guarda las que no te quieres perder.</p>
+          <div id="favorites-list" class="favorites-list" aria-live="polite"></div>
+          <button id="remove-last-favorite" class="button button-muted remove-last" type="button">Quitar último favorito</button>
+        </aside>
+      </div>
+      <footer>Una pequeña colección para tus próximas noches de cine.</footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

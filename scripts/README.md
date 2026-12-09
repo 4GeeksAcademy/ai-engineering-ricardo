@@ -1,3 +1,8 @@
+# Proyectos de scripts
+
+- `typescript-node/`: ejercicios y compilación TypeScript para Node.
+- `movies/`: catálogo de películas independiente con Vite y TypeScript.
+
 # `scripts` folder
 
 This folder contains **helper scripts** for the monorepo: development automation, maintenance utilities, repetitive tasks (setup, lint, migrations, data generation, etc.), and internal tooling.
